@@ -20,7 +20,7 @@ Projekti arendamise käigus teeme kindlasti koosolekuid, et mitmekesi lahendada 
 ### 2. Etapp
 * Mitmekeelne kasutajaliides (4,2p)
 * Veebilehel sisu esitamine kaardil (4,2p)
-* Rakenduse ülesseadmine testkeskkonda (8,4p)
+* Rakenduse ülesseadmine testkeskkonda (6p)
 * (X)HTML kehtivus (2p)
 * CSS kehtivus (2p)
 
@@ -68,9 +68,9 @@ Projekti arendamise käigus teeme kindlasti koosolekuid, et mitmekesi lahendada 
 
 ### 6. Etapp
 * Andmete surumine (st. data push) (1,8p)
-* Päringute arvu ja mahu piiramine (3,6p)
-* Automaattestid (3,6p)
-* Jõudlustestid (3,6p)
+* Päringute arvu ja mahu piiramine (6p)
+* Automaattestid (6p)
+* Jõudlustestid (6p)
 * (X)HTML kehtivus (2p)
 * CSS kehtivus (2p)
 * Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (2p)
