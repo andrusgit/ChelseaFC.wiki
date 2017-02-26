@@ -1,3 +1,5 @@
+# Projektiplaan
+
 Projekti jaoks kasutame Bootstrap raaamistikku. Programmeerimiskeeltest lähevad kasutusse html, css, javascript ja andmebaaside tarvis SQL.
 
 Meeskond töötab ühtse löögirusikana. Selleks, et kõik rühma liikmed saaksid sellest kursusest võimalikult palju kasu, saavad kõik liikmed ülesandeid igast valdkonnast. Projektil puudub otsene juht, et mitte kellegi õlgadele panna vastutusrikast liidrikoormat.
@@ -7,3 +9,72 @@ Meeskond töötab ühtse löögirusikana. Selleks, et kõik rühma liikmed saaks
 Projekti kavatseme panustada ikkagi võrdses mahus. Kuna oleme kõik arvamusel, et semestri lõpus on kindlasti kiiremad ajad ning ka varem tehtud ülesannete eest saab rohkem punkte, siis on meie eesmärk suur osa tööst lõpetada enne viimaseid etappe. Meie teiseks eesmärgiks on koguda jooksvalt hinnatavate kriteeriumite eest võimalikult palju punkte, seega proovime alati järgida erinevaid kehtivusi ning vastavusi standarditele.
 
 Projekti arendamise käigus teeme kindlasti koosolekuid, et mitmekesi lahendada keerulisemaid probleeme ning et paika panna lõplik tööjaotus. Suur osa tööst saab aga eeldatavasti toimuma individuaalselt ja läbi sotsiaalmeedia.
+
+# Veenduge ja näidake praktikumikaaslastele, et planeeritud ajakava alusel te teenite projekti eest vähemalt 50 punkti.
+
+1. Etapp
+Rakenduse koodirepositooriumi üles seadmine (1p)
+Prototüüp (3p)
+Projektiplaan (6p)
+
+2. Etapp
+Mitmekeelne kasutajaliides (4,2p)
+Veebilehel sisu esitamine kaardil (4,2p)
+Rakenduse ülesseadmine testkeskkonda (8,4p)
+(X)HTML kehtivus (2p)
+CSS kehtivus (2p)
+
+
+3. Etapp
+Agregeeritud andmete esitamine (1,2p)
+Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (3,6p)
+Autentimine (3,6p)
+Andmebaasi andmete esitamine (1,2p)
+Andmete salvestamine andmebaasi (1,2p)
+(X)HTML kehtivus (2p)
+CSS kehtivus (2p)
+Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (2p)
+Vastavus WCAG 2.0 standardile Tase AA (1p)
+
+
+4. Etapp
+CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili (1p)
+Autentimine (ID-kaart) (6p)
+XML-põhiste keelte kooskasutus (3p)
+AJAX kasutamine (3p)
+Leheosade hilisem laadimine (1p)
+Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (1p)
+(X)HTML kehtivus (2p)
+CSS kehtivus (2p)
+Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (2p)
+Vastavus WCAG 2.0 standardile Tase AA (1p)
+Veebilehitsejate tugi (1p)
+Aknasuuruste tugi (1p)
+Heade praktikate järgimine (3p)
+
+5. Etapp
+Autoriseerimine (2,4p)
+Pangalingi kasutamine(2,4p)
+Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (0,8p)
+AJAX viited (0,8p)
+Interaktiivne ehk rakendusesisene abiinfo (0,8p)
+(X)HTML kehtivus (2p)
+CSS kehtivus (2p)
+Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (2p)
+Vastavus WCAG 2.0 standardile Tase AA (1p)
+Veebilehitsejate tugi (1p)
+Aknasuuruste tugi (1p)
+Heade praktikate järgimine (3p)
+
+6. Etapp
+Andmete surumine (st. data push) (1,8p)
+Päringute arvu ja mahu piiramine (3,6p)
+Automaattestid (3,6p)
+Jõudlustestid (3,6p)
+(X)HTML kehtivus (2p)
+CSS kehtivus (2p)
+Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (2p)
+Vastavus WCAG 2.0 standardile Tase AA (1p)
+Veebilehitsejate tugi (1p)
+Aknasuuruste tugi (1p)
+Heade praktikate järgimine (3p)
