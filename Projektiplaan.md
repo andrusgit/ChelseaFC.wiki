@@ -12,12 +12,12 @@ Projekti arendamise käigus teeme kindlasti koosolekuid, et mitmekesi lahendada 
 
 # Veenduge ja näidake praktikumikaaslastele, et planeeritud ajakava alusel te teenite projekti eest vähemalt 50 punkti.
 
-1. Etapp
+### 1. Etapp
 * Rakenduse koodirepositooriumi üles seadmine (1p)
 * Prototüüp (3p)
 * Projektiplaan (6p)
 
-2. Etapp
+### 2. Etapp
 * Mitmekeelne kasutajaliides (4,2p)
 * Veebilehel sisu esitamine kaardil (4,2p)
 * Rakenduse ülesseadmine testkeskkonda (8,4p)
@@ -25,7 +25,7 @@ Projekti arendamise käigus teeme kindlasti koosolekuid, et mitmekesi lahendada 
 * CSS kehtivus (2p)
 
 
-3. Etapp
+### 3. Etapp
 * Agregeeritud andmete esitamine (1,2p)
 * Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (3,6p)
 * Autentimine (3,6p)
@@ -37,7 +37,7 @@ Projekti arendamise käigus teeme kindlasti koosolekuid, et mitmekesi lahendada 
 * Vastavus WCAG 2.0 standardile Tase AA (1p)
 
 
-4. Etapp
+### 4. Etapp
 * CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili (1p)
 * Autentimine (ID-kaart) (6p)
 * XML-põhiste keelte kooskasutus (3p)
@@ -52,7 +52,7 @@ Projekti arendamise käigus teeme kindlasti koosolekuid, et mitmekesi lahendada 
 * Aknasuuruste tugi (1p)
 * Heade praktikate järgimine (3p)
 
-5. Etapp
+### 5. Etapp
 * Autoriseerimine (2,4p)
 * Pangalingi kasutamine(2,4p)
 * Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (0,8p)
@@ -66,7 +66,7 @@ Projekti arendamise käigus teeme kindlasti koosolekuid, et mitmekesi lahendada 
 * Aknasuuruste tugi (1p)
 * Heade praktikate järgimine (3p)
 
-6. Etapp
+### 6. Etapp
 * Andmete surumine (st. data push) (1,8p)
 * Päringute arvu ja mahu piiramine (3,6p)
 * Automaattestid (3,6p)
