@@ -21,8 +21,12 @@ Projekti arendamise käigus teeme kindlasti koosolekuid, et mitmekesi lahendada 
 * Mitmekeelne kasutajaliides (4,2p)
 * Veebilehel sisu esitamine kaardil (4,2p)
 * Rakenduse ülesseadmine testkeskkonda (6p)
+* Autentimine (ID-kaart) (8,4p)
+* XML-põhiste keelte kooskasutus (4,2p)
 * (X)HTML kehtivus (2p)
 * CSS kehtivus (2p)
+* CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili (1,4p)
+* AJAX kasutamine (4,2p)
 
 
 ### 3. Etapp
@@ -35,7 +39,8 @@ Projekti arendamise käigus teeme kindlasti koosolekuid, et mitmekesi lahendada 
 * (X)HTML kehtivus (2p)
 * CSS kehtivus (2p)
 * Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (2p)
-* Vastavus WCAG 2.0 standardile Tase AA (1p)* Autoriseerimine (3,6p)
+* Vastavus WCAG 2.0 standardile Tase AA (1p)
+* Autoriseerimine (3,6p)
 * Pangalingi kasutamine(3,6p)
 * Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (1,2p)
 
@@ -44,10 +49,6 @@ Projekti arendamise käigus teeme kindlasti koosolekuid, et mitmekesi lahendada 
 ### 4. Etapp
 * AJAX viited (1p)
 * Interaktiivne ehk rakendusesisene abiinfo (1p)
-* CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili (1p)
-* Autentimine (ID-kaart) (6p)
-* XML-põhiste keelte kooskasutus (3p)
-* AJAX kasutamine (3p)
 * Leheosade hilisem laadimine (1p)
 * Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele (1p)
 * (X)HTML kehtivus (2p)
