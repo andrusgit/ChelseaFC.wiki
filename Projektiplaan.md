@@ -26,6 +26,7 @@ Projekti arendamise käigus teeme kindlasti koosolekuid, et mitmekesi lahendada 
 
 
 ### 3. Etapp
+* Andmete surumine (st. data push) (3,6p)
 * Agregeeritud andmete esitamine (1,2p)
 * Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (3,6p)
 * Autentimine (3,6p)
@@ -34,10 +35,15 @@ Projekti arendamise käigus teeme kindlasti koosolekuid, et mitmekesi lahendada 
 * (X)HTML kehtivus (2p)
 * CSS kehtivus (2p)
 * Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (2p)
-* Vastavus WCAG 2.0 standardile Tase AA (1p)
+* Vastavus WCAG 2.0 standardile Tase AA (1p)* Autoriseerimine (3,6p)
+* Pangalingi kasutamine(3,6p)
+* Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (1,2p)
+
 
 
 ### 4. Etapp
+* AJAX viited (1p)
+* Interaktiivne ehk rakendusesisene abiinfo (1p)
 * CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili (1p)
 * Autentimine (ID-kaart) (6p)
 * XML-põhiste keelte kooskasutus (3p)
@@ -53,11 +59,6 @@ Projekti arendamise käigus teeme kindlasti koosolekuid, et mitmekesi lahendada 
 * Heade praktikate järgimine (3p)
 
 ### 5. Etapp
-* Autoriseerimine (2,4p)
-* Pangalingi kasutamine(2,4p)
-* Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (0,8p)
-* AJAX viited (0,8p)
-* Interaktiivne ehk rakendusesisene abiinfo (0,8p)
 * (X)HTML kehtivus (2p)
 * CSS kehtivus (2p)
 * Kujundus, sisu ja loogika on eraldatud (CSS, HTML, Javascript, server-side code, andmebaas) (2p)
@@ -67,7 +68,6 @@ Projekti arendamise käigus teeme kindlasti koosolekuid, et mitmekesi lahendada 
 * Heade praktikate järgimine (3p)
 
 ### 6. Etapp
-* Andmete surumine (st. data push) (1,8p)
 * Päringute arvu ja mahu piiramine (6p)
 * Automaattestid (6p)
 * Jõudlustestid (6p)
