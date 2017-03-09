@@ -18,16 +18,26 @@ Projekti arendamise käigus teeme kindlasti koosolekuid, et mitmekesi lahendada 
 * Projektiplaan (6p)
 
 ### 2. Etapp
-* Mitmekeelne kasutajaliides (4,2p)
-* Veebilehel sisu esitamine kaardil (4,2p)
-* Rakenduse ülesseadmine testkeskkonda (6p)
-* Autentimine (ID-kaart) (8,4p)
-* XML-põhiste keelte kooskasutus (4,2p)
+Jooksvad punktid:
+* WCAG Tase AA (1p)
+* Veebilehitsejate tugi (1p)
+* Aknasuuruste tugi (1p)
 * (X)HTML kehtivus (2p)
 * CSS kehtivus (2p)
+* Kujundus, sisu ja loogika on eraldatud (CSS, HTML, JS, server-side code, andmebaas) (2p)
+
+Tähtajalised (2. etapp):
+* Rakenduse ülesseadmine testkeskkonda (6p)
+
+Võtted:
 * CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili (1,4p)
+* Mitmekeelne kasutajaliides (4,2p)
+* Veebilehel sisu esitamine kaardil (4,2p)
+* XML-põhiste keelte kooskasutus (4,2p)
 * AJAX kasutamine (4,2p)
 
+Maybe:
+* Autentimine (ID-kaart) (8,4p)
 
 ### 3. Etapp
 * Andmete surumine (st. data push) (3,6p)
