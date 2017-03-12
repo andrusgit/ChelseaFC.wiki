@@ -24,7 +24,7 @@ Jooksvad punktid:
 * Aknasuuruste tugi (1p)
 * (X)HTML kehtivus (2p)
 * CSS kehtivus (2p)
-    NB! Validaatorid näitavad bootstrap'i css faile uurides mitmeid erroreid. Sellel on aga mõjuv põhjus - Bootstrap kasutab CSS brauserite "häkke", et vanadel bugistel brauseritel võimalikult hea kogemus oleks. Neid ei tohiks arvestada kehtivuse rikkumistena. Bootstrap'i enda selgitus: http://getbootstrap.com/getting-started/#support-validators
+    **NB!** Validaatorid näitavad bootstrap'i css faile uurides mitmeid erroreid. Sellel on aga mõjuv põhjus - Bootstrap kasutab CSS brauserite "häkke", et vanadel bugistel brauseritel võimalikult hea kogemus oleks. Neid ei tohiks arvestada kehtivuse rikkumistena. Bootstrap'i enda selgitus: http://getbootstrap.com/getting-started/#support-validators
 * Kujundus, sisu ja loogika on eraldatud (CSS, HTML, JS, server-side code, andmebaas) (2p)
 * Heade praktikate järgimine (3p)
 
