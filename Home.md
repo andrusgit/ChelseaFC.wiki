@@ -1,1 +1,21 @@
-Welcome to the ChelseaFC wiki!
+### 1. Etapp
+* 1.10 Rakenduse koodirepositooriumi üles seadmine (1p)
+* 2.10 Prototüüp (3p)
+* 3.6 Projektiplaan (6p)
+
+### 2. Etapp
+Jooksvad punktid:
+* WCAG Tase AA (1p)
+* Veebilehitsejate tugi (1p)
+* Aknasuuruste tugi (1p)
+* (X)HTML kehtivus (2p)
+* CSS kehtivus (2p)
+    **NB!** Validaatorid näitavad bootstrap'i css faile uurides mitmeid erroreid. Sellel on aga mõjuv põhjus - Bootstrap kasutab CSS brauserite "häkke", et vanadel bugistel brauseritel võimalikult hea kogemus oleks. Neid ei tohiks arvestada kehtivuse rikkumistena. Bootstrap'i enda selgitus: http://getbootstrap.com/getting-started/#support-validators
+* Kujundus, sisu ja loogika on eraldatud (CSS, HTML, JS, server-side code, andmebaas) (2p)
+* Heade praktikate järgimine (3p)
+
+Tähtajalised (2. etapp):
+* 3.5 Rakenduse ülesseadmine testkeskkonda (6p)
+
+Võtted:
+* 1.9 CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili (1,4p)
