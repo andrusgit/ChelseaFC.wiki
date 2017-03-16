@@ -13,9 +13,9 @@ Projekti arendamise käigus teeme kindlasti koosolekuid, et mitmekesi lahendada 
 # Veenduge ja näidake praktikumikaaslastele, et planeeritud ajakava alusel te teenite projekti eest vähemalt 50 punkti.
 
 ### 1. Etapp
-* Rakenduse koodirepositooriumi üles seadmine (1p)
-* Prototüüp (3p)
-* Projektiplaan (6p)
+* 1.10 Rakenduse koodirepositooriumi üles seadmine (1p)
+* 2.10 Prototüüp (3p)
+* 3.6 Projektiplaan (6p)
 
 ### 2. Etapp
 Jooksvad punktid:
@@ -29,10 +29,10 @@ Jooksvad punktid:
 * Heade praktikate järgimine (3p)
 
 Tähtajalised (2. etapp):
-* Rakenduse ülesseadmine testkeskkonda (6p)
+* 3.5 Rakenduse ülesseadmine testkeskkonda (6p)
 
 Võtted:
-* CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili (1,4p)
+* 1.9 CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili (1,4p)
 
 ### 3. Etapp
 * Andmete surumine (st. data push) (3,6p)
