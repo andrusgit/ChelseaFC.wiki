@@ -24,10 +24,10 @@ Võtted:
 
 
 Võtted:
-* 1.1 Andmete salvestamine andmebaasi 
-* 1.2 Andmebaasi andmete esitamine (sh. JOIN lause)
-* 1.3 Agregeeritud andmete esitamine
-* 1.6 Interaktiivne ehk rakendusesisene abiinfo (pealehel kuulutuste nuppude kõrval)
-* 2.5 Veebilehel sisu esitamine kaardil
-* 2.8 Mitmekeelne kasutajaliides
-* 2.9 Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
+* 1.1 Andmete salvestamine andmebaasi - registreerimisel kasutaja salvestamine andmebaasi
+* 1.2 Andmebaasi andmete esitamine (sh. JOIN lause) - kuulutuste esitamine 
+* 1.3 Agregeeritud andmete esitamine - sisseloginud kasutajal, kui tema poolt on lisatud kuulutusi, siis näitab nende arvu kasutaja lehel
+* 1.6 Interaktiivne ehk rakendusesisene abiinfo - pealehel kuulutuste nuppude kõrval
+* 2.5 Veebilehel sisu esitamine kaardil - kontakti all
+* 2.8 Mitmekeelne kasutajaliides - vajuta eesti/suurbritannia lipule :)
+* 2.9 Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) - kasutaja lehe näitamine, kui üritada niisama sinna minna siis keelatakse see
