@@ -19,3 +19,10 @@ Tähtajalised (2. etapp):
 
 Võtted:
 * 1.9 CDN failide test: kui CDN serverile ligipääs puudub kasutatakse kohalikku faili (1,4p)
+
+### 3. Etapp
+
+
+Võtted:
+* 1.6 Interaktiivne ehk rakendusesisene abiinfo (pealehel kuulutuste nuppude kõrval)
+* 2.8 Mitmekeelne kasutajaliides
