@@ -25,7 +25,7 @@ Võtted:
 
 Võtted:
 * 1.1 Andmete salvestamine andmebaasi - registreerimisel kasutaja salvestamine andmebaasi
-* 1.2 Andmebaasi andmete esitamine (sh. JOIN lause) - kuulutuste esitamine 
+* 1.2 Andmebaasi andmete esitamine (sh. JOIN lause) - kuulutuste esitamine, võtab andmeid nii kasutajate tabelist (nimi) kui ka kuulutuste tabelist (ülejäänu)
 * 1.3 Agregeeritud andmete esitamine - sisseloginud kasutajal, kui tema poolt on lisatud kuulutusi, siis näitab nende arvu kasutaja lehel
 * 1.6 Interaktiivne ehk rakendusesisene abiinfo - pealehel kuulutuste nuppude kõrval
 * 2.5 Veebilehel sisu esitamine kaardil - kontakti all
