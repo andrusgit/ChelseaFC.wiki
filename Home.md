@@ -41,4 +41,5 @@ Võtted:
 * 1.8 Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) - proovida ükskõik kust sisse logida. Redirectitakse pärast sisselogimist tagasi sinna, kus kasutaja sisselogimist alustas.
 * 2.2 Pangalingi kasutamine (VAJA TEHA TEAVITUSE LEHT JA VIDEO ET LAURILE NÄIDATA ET LOCALHOSTIS NORMILT TÖÖTAB)
 * 2.3 Autentimine (Facebook)
+* 2.4 AJAX kasutamine (Loojate kontaktid)
 * 2.7 XML-põhiste keelte kooskasutus (KONTAKTID JA AADRESS)
