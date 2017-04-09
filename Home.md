@@ -37,8 +37,8 @@ Võtted:
 
 Võtted:
 * 1.4 Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele. (NÄITEKS KUULUTUSE PEALKIRJA PEALE VAJUTAD SIIS DESCRIPTION VMS)
+* 1.5 Leheosade hilisem laadimine (SEE ON VIST SEE ASI MIDA MA TEGIN JA ARVASIN ET ON AJAX)
 * 1.8 Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) - proovida ükskõik kust sisse logida. Redirectitakse pärast sisselogimist tagasi sinna, kus kasutaja sisselogimist alustas.
 * 2.2 Pangalingi kasutamine (VAJA TEHA TEAVITUSE LEHT JA VIDEO ET LAURILE NÄIDATA ET LOCALHOSTIS NORMILT TÖÖTAB)
 * 2.3 Autentimine (Facebook)
-* 2.4 AJAX kasutamine (KRT MA LOODAN ET SEE ON AJAX:p)
 * 2.7 XML-põhiste keelte kooskasutus (KONTAKTID JA AADRESS)
