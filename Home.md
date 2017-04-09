@@ -36,4 +36,4 @@ Võtted:
 
 
 Võtted:
-*1.8 Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) - proovida ükskõik kust sisse logida. Redirectitakse pärast sisselogimist tagasi sinna, kus kasutaja sisselogimist alustas.
+* 1.8 Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) - proovida ükskõik kust sisse logida. Redirectitakse pärast sisselogimist tagasi sinna, kus kasutaja sisselogimist alustas.
