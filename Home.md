@@ -31,3 +31,9 @@ Võtted:
 * 2.5 Veebilehel sisu esitamine kaardil - kontakti all
 * 2.8 Mitmekeelne kasutajaliides - vajuta eesti/suurbritannia lipule :)
 * 2.9 Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu) - kasutaja lehe näitamine, kui üritada niisama sinna minna siis keelatakse see
+
+### 4. Etapp
+
+
+Võtted:
+*1.8 Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati) - proovida ükskõik kust sisse logida. Redirectitakse pärast sisselogimist tagasi sinna, kus kasutaja sisselogimist alustas.
