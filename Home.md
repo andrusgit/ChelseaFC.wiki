@@ -43,3 +43,9 @@ Võtted:
 * 2.3 Autentimine (Facebook)
 * 2.4 AJAX kasutamine (Loojate kontaktide laadimine)
 * 2.7 XML-põhiste keelte kooskasutus (Aadress ning ettevõtte kontaktid on võetud failist kontakt.xml)
+
+### 5. Etapp
+
+
+Võtted:
+* 2.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (Maandumisleht, kui kasutaja üritab ilma internetiühenduseta lehte kasutada)
