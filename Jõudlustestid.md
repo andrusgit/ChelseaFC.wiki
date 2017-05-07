@@ -1,3 +1,5 @@
+Suuremate piltide nägemiseks parema klikiga pildi peal ja open image in new tab. :)
+
 # Loadimpact
 
 5 minuti jooksul kasutas meie saiti 100 virtuaalkasutajat, nende arv ajapikku kasvas. Esimesel pildil on näha nende arvu kasvamine ajas ning keskmine virtuaalkasutaja laadimisaeg.
