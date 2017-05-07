@@ -48,5 +48,5 @@ Võtted:
 * 2.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (Maandumisleht, kui kasutaja üritab ilma internetiühenduseta lehte kasutada)
 ### 6. Etapp
 * 3.2 [Optimiseerimine](https://github.com/andrusgit/ChelseaFC/wiki/Optimiseerimine)
-* 3.3 Automaattestid
-* 3.4 Jõudlustestid
+* 3.3 [Automaattestid](https://github.com/andrusgit/ChelseaFC/wiki/Automaattestid)
+* 3.4 [Jõudlustestid](https://github.com/andrusgit/ChelseaFC/wiki/Jõudlustestid)
