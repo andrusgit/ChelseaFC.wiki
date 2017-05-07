@@ -1,0 +1,1 @@
+![](file:///C:/Users/Ako%20oma/Documents/JOOKSUPOISS/algus1.png)
