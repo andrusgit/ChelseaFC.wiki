@@ -45,10 +45,7 @@ Võtted:
 * 2.7 XML-põhiste keelte kooskasutus (Aadress ning ettevõtte kontaktid on võetud failist kontakt.xml)
 
 ### 5. Etapp
-
+* 2.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (Maandumisleht, kui kasutaja üritab ilma internetiühenduseta lehte kasutada)
 ### 6. Etapp
 * 3.2 Optimiseerimine
-
-
-Võtted:
-* 2.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (Maandumisleht, kui kasutaja üritab ilma internetiühenduseta lehte kasutada)
+* 3.4 Jõudlustestid
