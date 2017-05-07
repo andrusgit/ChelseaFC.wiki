@@ -1,5 +1,5 @@
 
-Kuna hetkel meie lehekülg postitatud kuulutuste kustutamise funktsionaalsust ei võimalda (praegu saab seda teha ainult cPanel-i kaudu), ei ole seda automaattestide sisse lisatud.
+Kuna hetkel meie lehekülg postitatud kuulutuste kustutamise funktsionaalsust ei võimalda (praegu saab seda teha ainult cPanel-i kaudu), ei ole seda automaattestidesse lisatud.
 
 ## Skoop
 Hetkel hõlmavad automaattestid järgmist:
