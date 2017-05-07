@@ -12,5 +12,6 @@ Alloleval pildil on näha 1) Ribalaiuse suurus 2) Mitu päringut sekundis soorit
 
 # Apache JMeter
 
-![](https://ibb.co/nktDMQ)
-![](https://ibb.co/bSqtMQ)
+![](http://4.1m.yt/piktdzG.jpg)
+
+![](http://4.1m.yt/qFQZts7.png)
