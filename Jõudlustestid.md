@@ -9,3 +9,8 @@ Konfigureerisime nii, et 25 kasutajat oleks Ameerikast, 50 Euroopast ning 25 Aas
 Alloleval pildil on näha 1) Ribalaiuse suurus 2) Mitu päringut sekundis sooritati 3) TCP ühenduste arv
 
 ![](http://4.1m.yt/5kccJJP.jpg)
+
+# Apache JMeter
+
+![](https://ibb.co/nktDMQ)
+![](https://ibb.co/bSqtMQ)
