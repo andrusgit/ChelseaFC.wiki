@@ -8,5 +8,5 @@ Hetkel hõlmavad automaattestid järgmisi funktsionaalsusi:
 * Kuulutuse lisamine
 
 Automaattestid on sooritatud Selenium-i abil ning nende jooksutamist on näha järgmises videos:
-
+`<iframe width="560" height="315" src="https://www.youtube.com/embed/ADHcvchVuQc" frameborder="0" allowfullscreen></iframe>`
 
