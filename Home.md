@@ -46,6 +46,9 @@ Võtted:
 
 ### 5. Etapp
 
+### 6. Etapp
+* 3.2 Optimiseerimine
+
 
 Võtted:
 * 2.6 Võrguühenduseta kasutatav vähemalt osa funktsionaalsust (Maandumisleht, kui kasutaja üritab ilma internetiühenduseta lehte kasutada)
