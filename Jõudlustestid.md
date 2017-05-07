@@ -12,6 +12,16 @@ Alloleval pildil on näha 1) Ribalaiuse suurus 2) Mitu päringut sekundis soorit
 
 # Apache JMeter
 
+Esimesel pildil on näha lehtede keskmine laadimisaeg millisekundites, sh ka näiteks sisselogimine (method=POST) andmetega email:toomas@toomas.toomas ja parool:Toomas123, mõned JavaScript failid jne. 
+
 ![](http://4.1m.yt/piktdzG.jpg)
+
+Teisel pildil on näha, et kõik 100 kasutajat tegid päringuid 20 korda, st iga lehe kohta on 2000 päringut kokku.
+Olulisem informatsioon: 
+Average, Min, Max, Median - keskmine, minimaalne ja maksimaalne päringu reaktsiooniaeg ning mediaan.
+Throughput - päringute arv sekundis
+Recieved KB/sec - saadud kilobaite sekundi kohta
+Sent KB/sec - saadetud kilobaite sekundi kohta
+Error % - vigade protsent päringutes
 
 ![](http://4.1m.yt/qFQZts7.png)
