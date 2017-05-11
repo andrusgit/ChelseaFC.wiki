@@ -6,8 +6,8 @@
 
 ### Soovitatud parandused veebilehele
 
-*Leverage browser caching
-*Specify a Vary: Accept-Encoding header
+* Leverage browser caching
+* Specify a Vary: Accept-Encoding header
 
 Mõlemat soovitust võeti kuulda.
 Esimese soovituse kohaselt lisati public_html/.htaccess faili aegumistähtaeg vahemälus olevatele failidele.
